@@ -1,0 +1,230 @@
+.header {
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Primera fila: Logo y fecha */
+.header__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.header__brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header__brand img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: contain;
+    background: #f3f4f6;
+    padding: 6px;
+}
+
+.header__brand span {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #111827;
+    font-family: Georgia, serif;
+}
+
+.header__info {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.header__date {
+    font-size: 0.9rem;
+    color: #6b7280;
+    text-transform: capitalize;
+}
+
+/* Segunda fila: Navegación y buscador */
+.header__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 2rem;
+    background: #1f2937;
+    gap: 1rem;
+}
+
+.header__menu {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.header__menu-item {
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    transition: background 0.2s, color 0.2s;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.header__menu-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fbbf24;
+}
+
+.header__menu-item--home {
+    background: #374151;
+}
+
+/* Buscador */
+.header__search {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #ffffff;
+    border-radius: 6px;
+    padding: 0.25rem 0.5rem;
+    min-width: 250px;
+}
+
+.header__search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 0.5rem;
+    font-size: 0.9rem;
+    background: transparent;
+    color: #111827;
+}
+
+.header__search-input::placeholder {
+    color: #9ca3af;
+}
+
+.header__search-button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 1.1rem;
+    padding: 0.25rem 0.5rem;
+    transition: transform 0.2s;
+}
+
+.header__search-button:hover {
+    transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .header__top {
+        padding: 0.875rem 1.5rem;
+    }
+
+    .header__bottom {
+        padding: 0.625rem 1.5rem;
+    }
+
+    .header__brand span {
+        font-size: 1.5rem;
+    }
+
+    .header__menu {
+        gap: 0.25rem;
+    }
+
+    .header__menu-item {
+        padding: 0.4rem 0.75rem;
+        font-size: 0.8rem;
+    }
+
+    .header__search {
+        min-width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header__top {
+        padding: 0.75rem 1rem;
+        flex-direction: column;
+        gap: 0.75rem;
+        text-align: center;
+    }
+
+    .header__brand {
+        justify-content: center;
+    }
+
+    .header__brand img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .header__brand span {
+        font-size: 1.35rem;
+    }
+
+    .header__bottom {
+        flex-direction: column;
+        gap: 0.75rem;
+        padding: 0.75rem 1rem;
+    }
+
+    .header__menu {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    .header__menu-item {
+        font-size: 0.75rem;
+        padding: 0.4rem 0.7rem;
+    }
+
+    .header__search {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .header__top {
+        padding: 0.625rem 0.75rem;
+    }
+
+    .header__brand img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .header__brand span {
+        font-size: 1.2rem;
+    }
+
+    .header__date {
+        font-size: 0.8rem;
+    }
+
+    .header__bottom {
+        padding: 0.625rem 0.75rem;
+    }
+
+    .header__menu-item {
+        font-size: 0.7rem;
+        padding: 0.35rem 0.6rem;
+    }
+
+    .header__menu-item--home {
+        font-size: 0.65rem;
+    }
+}
